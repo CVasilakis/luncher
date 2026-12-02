@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French. What each string is for: values/strings.xml. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2"
+xmlns:tools="http://schemas.android.com/tools">
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_hide_apps">Applications masquées</string>
+    <string name="settings_hidden">Masquée</string>
+    <string name="settings_app_renamed">Renommée : \u2068%1$s\u2069</string>
+    <string name="settings_no_apps">Aucune application TV installée</string>
+    <string name="settings_appearance">Apparence</string>
+    <string name="settings_appearance_tiles">Tuiles</string>
+    <string name="settings_appearance_top_bar">Date et heure</string>
+    <string name="settings_appearance_vertical_alignment">Alignement vertical</string>
+    <string name="settings_appearance_top">Haut</string>
+    <string name="settings_appearance_bottom">Bas</string>
+    <string name="settings_appearance_center">Centre</string>
+    <string name="settings_appearance_horizontal_alignment">Alignement horizontal</string>
+    <string name="settings_appearance_full_bottom_row">Ligne du bas complète</string>
+    <string name="settings_appearance_corner_radius">Arrondi des coins</string>
+    <string name="settings_appearance_radius_dp"><xliff:g id="radius" example="8">%1$d</xliff:g> dp</string>
+    <string name="settings_appearance_pill">Pilule</string>
+    <string name="settings_appearance_focus_frame">Cadre de sélection</string>
+    <string name="settings_appearance_app_name">Nom de l’application</string>
+    <string name="settings_appearance_when_focused">Lorsque sélectionnée</string>
+    <string name="settings_appearance_always">Toujours</string>
+    <string name="settings_appearance_time">Heure</string>
+    <string name="settings_appearance_date">Date</string>
+    <string name="settings_appearance_shown">Visible</string>
+    <string name="settings_appearance_hidden">Invisible</string>
+    <string name="settings_appearance_clock_side">Position</string>
+    <string name="settings_appearance_left">Gauche</string>
+    <string name="settings_appearance_right">Droite</string>
+    <string name="settings_appearance_time_side">Ordre d’affichage</string>
+    <string name="settings_appearance_time_first">Heure en premier</string>
+    <string name="settings_appearance_date_first">Date en premier</string>
+    <string name="settings_appearance_background">Arrière-plan</string>
+    <string name="settings_appearance_fit">Ajuster</string>
+    <string name="settings_appearance_fill">Remplir</string>
+    <string name="settings_appearance_stretch">Étirer</string>
+    <string name="settings_appearance_position">Position</string>
+    <string name="settings_appearance_dim">Assombrissement</string>
+    <string name="settings_appearance_dim_light">Léger</string>
+    <string name="settings_appearance_dim_medium">Moyen</string>
+    <string name="settings_appearance_dim_strong">Fort</string>
+    <string name="settings_appearance_blur">Flou</string>
+    <string name="settings_appearance_light">Léger</string>
+    <string name="settings_appearance_medium">Moyen</string>
+    <string name="settings_appearance_strong">Fort</string>
+    <string name="settings_appearance_on">Activé</string>
+    <string name="settings_appearance_off">Désactivé</string>
+    <string name="settings_appearance_reset">Rétablir</string>
+    <string name="settings_appearance_reset_question">Rétablir les paramètres d’apparence d’origine ?</string>
+    <string name="settings_appearance_reset_text">Chaque paramètre est rétabli à sa valeur d’origine.</string>
+    <string name="settings_appearance_reset_text_background">Chaque paramètre est rétabli à sa valeur d’origine : l’accueil n’aura plus d’arrière-plan. L’arrière-plan reste dans la bibliothèque d’images de Luncher.</string>
+    <string name="settings_appearance_reset_confirm">Rétablir</string>
+    <string name="settings_system">Paramètres système</string>
+    <string name="settings_system_unavailable">Paramètres système indisponibles sur cet appareil</string>
+    <string name="settings_pictures_hint">Maintenez OK sur une image pour la renommer ou la supprimer</string>
+    <string name="settings_background_title">Éditeur d’arrière-plan</string>
+    <string name="settings_tile_banner_title">Éditeur de bannière de tuile</string>
+    <string name="settings_picture_editor_save">Enregistrer</string>
+    <string name="settings_picture_editor_delete_all">Tout supprimer</string>
+    <string name="settings_pictures_delete_all_question">Supprimer toutes les images ?</string>
+    <plurals name="settings_pictures_delete_all_used_background"
+        tools:ignore="ImpliedQuantity">
+        <item quantity="one">Utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
+        <item quantity="other">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
+        <item quantity="many">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
+    </plurals>
+    <plurals name="settings_pictures_delete_all_text"
+        tools:ignore="ImpliedQuantity">
+        <item quantity="one">L’image est supprimée uniquement de la bibliothèque d’images de Luncher.</item>
+        <item quantity="other">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement de la bibliothèque d’images de Luncher.</item>
+        <item quantity="many">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement de la bibliothèque d’images de Luncher.</item>
+    </plurals>
+    <string name="settings_picture_editor_discard_question">Abandonner les modifications ?</string>
+    <string name="settings_background_discard_text">Les modifications apportées à l’arrière-plan ne sont pas enregistrées.</string>
+    <string name="settings_tile_banner_discard_text">Les modifications apportées à la bannière de tuile ne sont pas enregistrées.</string>
+    <string name="settings_picture_editor_discard">Abandonner</string>
+    <string name="settings_background_applying">Traitement de l’arrière-plan…</string>
+    <string name="settings_tile_banner_saving">Traitement de la bannière de la tuile…</string>
+    <string name="settings_pictures_preparing">Préparation de l’image…</string>
+    <string name="settings_pictures_preparing_count">Préparation de l’image <xliff:g id="number" example="3">%1$d</xliff:g> sur <xliff:g id="total" example="10">%2$d</xliff:g>…</string>
+    <string name="settings_received_adding">Ajout de l’image…</string>
+    <string name="settings_received_saved">Image ajoutée</string>
+    <string name="settings_received_adding_count">Ajout de l’image <xliff:g id="number" example="3">%1$d</xliff:g> sur <xliff:g id="total" example="10">%2$d</xliff:g>…</string>
+    <plurals name="settings_received_saved_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image ajoutée</item>
+        <item quantity="other"><xliff:g id="count" example="9">%d</xliff:g> images ajoutées</item>
+        <item quantity="many"><xliff:g id="count" example="9">%d</xliff:g> images ajoutées</item>
+    </plurals>
+    <string name="settings_received_none_added">Aucune image ajoutée</string>
+    <string name="settings_received_nothing">Rien à ajouter</string>
+    <string name="settings_received_nothing_text">L’application n’a partagé aucune image.</string>
+    <plurals name="settings_received_already_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image est déjà présente dans Luncher</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà présentes dans Luncher</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà présentes dans Luncher</item>
+    </plurals>
+    <plurals name="settings_received_not_a_picture_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> fichier n’est pas une image ou est endommagé</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> fichiers ne sont pas des images ou sont endommagés</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> fichiers ne sont pas des images ou sont endommagés</item>
+    </plurals>
+    <plurals name="settings_received_unsupported_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image utilise un format non pris en charge par cette TV</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images utilisent un format non pris en charge par cette TV</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images utilisent un format non pris en charge par cette TV</item>
+    </plurals>
+    <plurals name="settings_received_too_large_bytes_count">
+        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> image dépasse la taille maximale de <xliff:g id="size" example="50 MB">%2$s</xliff:g></item>
+        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> images dépassent la taille maximale de <xliff:g id="size" example="50 MB">%2$s</xliff:g></item>
+        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> images dépassent la taille maximale de <xliff:g id="size" example="50 MB">%2$s</xliff:g></item>
+    </plurals>
+    <plurals name="settings_received_too_large_pixels_count">
+        <item quantity="one"><xliff:g id="count" example="1">%1$d</xliff:g> image dépasse la limite de <xliff:g id="megapixels" example="64">%2$d</xliff:g> mégapixels</item>
+        <item quantity="other"><xliff:g id="count" example="2">%1$d</xliff:g> images dépassent la limite de <xliff:g id="megapixels" example="64">%2$d</xliff:g> mégapixels</item>
+        <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> images dépassent la limite de <xliff:g id="megapixels" example="64">%2$d</xliff:g> mégapixels</item>
+    </plurals>
+    <plurals name="settings_received_name_taken_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image porte un nom déjà utilisé dans Luncher</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans Luncher</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans Luncher</item>
+    </plurals>
+    <plurals name="settings_received_unreadable_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image n’a pas pu être lue</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être lues</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être lues</item>
+    </plurals>
+    <plurals name="settings_received_no_space_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image n’a pas pu être ajoutée : espace de stockage insuffisant</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être ajoutées : espace de stockage insuffisant</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être ajoutées : espace de stockage insuffisant</item>
+    </plurals>
+    <plurals name="settings_received_cancelled_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image n’a pas pu être ajoutée : opération annulée</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être ajoutées : opération annulée</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images n’ont pas pu être ajoutées : opération annulée</item>
+    </plurals>
+    <plurals name="settings_received_too_many">
+        <item quantity="one">Trop d’images : <xliff:g id="most" example="1">%d</xliff:g> image peut être ajoutée à la fois. Partagez-en moins, puis réessayez.</item>
+        <item quantity="other">Trop d’images : <xliff:g id="most" example="100">%d</xliff:g> images peuvent être ajoutées à la fois. Partagez-en moins, puis réessayez.</item>
+        <item quantity="many">Trop d’images : <xliff:g id="most" example="100">%d</xliff:g> images peuvent être ajoutées à la fois. Partagez-en moins, puis réessayez.</item>
+    </plurals>
+    <string name="settings_pictures_adding">Ajout de l’image…</string>
+    <string name="settings_pictures_how">Pour ajouter une image :</string>
+    <string name="settings_pictures_how_share">Dans un gestionnaire de fichiers ou une galerie, sélectionnez Partager, puis Luncher.</string>
+    <string name="settings_pictures_how_folder">Ou copiez les images dans le répertoire suivant, sur la TV ou sur une clé USB, puis sélectionnez Ajouter depuis un répertoire :</string>
+    <string name="settings_pictures_add_from_folder">Ajouter depuis un répertoire</string>
+    <string name="settings_pictures_details"><xliff:g id="width" example="1920">%1$d</xliff:g> × <xliff:g id="height" example="1080">%2$d</xliff:g> · <xliff:g id="size" example="3.1 MB">%3$s</xliff:g></string>
+    <string name="settings_pictures_no_picture">Pas d’image</string>
+    <string name="settings_tile_banner_original">Bannière d’origine</string>
+    <string name="settings_tile_banner_backdrop">Fond</string>
+    <string name="settings_tile_banner_none">Aucun</string>
+    <string name="settings_tile_banner_light_glass">Clair</string>
+    <string name="settings_tile_banner_dark_glass">Sombre</string>
+    <string name="settings_tile_banner_frosted">Flouté</string>
+    <string name="settings_tile_banner_focus">Sélection</string>
+    <string name="settings_tile_banner_tile">Tuile</string>
+    <string name="settings_tile_banner_shape">Forme</string>
+    <string name="settings_pictures_unnamed">Image</string>
+    <string name="settings_pictures_delete">Supprimer</string>
+    <string name="settings_pictures_delete_question">Supprimer <xliff:g id="name" example="beach.png">%1$s</xliff:g> ?</string>
+    <string name="settings_pictures_delete_used_background">Utilisée comme arrière-plan : l’accueil n’en aura plus</string>
+    <plurals name="settings_pictures_delete_used_tiles"
+        tools:ignore="ImpliedQuantity">
+        <item quantity="one">Utilisée sur une tuile : celle-ci retrouvera son image d’origine.</item>
+        <item quantity="other">Utilisée sur <xliff:g id="count" example="3">%d</xliff:g> tuiles : celles-ci retrouveront leur image d’origine.</item>
+        <item quantity="many">Utilisée sur <xliff:g id="count" example="3">%d</xliff:g> tuiles : celles-ci retrouveront leur image d’origine.</item>
+    </plurals>
+    <string name="settings_pictures_delete_text">L’image est supprimée uniquement de la bibliothèque d’images de Luncher.</string>
+    <string name="settings_pictures_sentences"><xliff:g id="first" example="Used on a tile.">%1$s</xliff:g> <xliff:g id="next" example="The picture is deleted.">%2$s</xliff:g></string>
+    <string name="settings_pictures_rename">Renommer</string>
+    <string name="settings_pictures_rename_title">Renommer l’image</string>
+    <string name="settings_pictures_rename_no_name">Saisir un nom</string>
+    <string name="settings_pictures_cancel">Annuler</string>
+    <string name="settings_pictures_ok">OK</string>
+    <string name="settings_pictures_not_added">Image non ajoutée</string>
+    <string name="settings_pictures_already">Déjà présente dans Luncher</string>
+    <string name="settings_pictures_not_a_picture">Le fichier n’est pas une image ou est endommagé.</string>
+    <string name="settings_pictures_unsupported">Cette TV ne prend pas en charge le format <xliff:g id="format" example="HEIF (HEIC)">%1$s</xliff:g>. Convertissez l’image en JPEG ou en PNG, puis réessayez.</string>
+    <string name="settings_pictures_too_large_bytes">Image trop volumineuse : plus de <xliff:g id="size" example="50 MB">%1$s</xliff:g>.</string>
+    <plurals name="settings_pictures_too_large_pixels">
+        <item quantity="one">Image trop volumineuse : plus de <xliff:g id="megapixels" example="1">%d</xliff:g> mégapixel.</item>
+        <item quantity="other">Image trop volumineuse : plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels.</item>
+        <item quantity="many">Image trop volumineuse : plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels.</item>
+    </plurals>
+    <string name="settings_pictures_unreadable">Le fichier ne peut pas être lu. Copiez-le dans le répertoire <xliff:g id="folder" example="Android/media/com.luncher.launcher">%1$s</xliff:g> sur cette TV ou sur une clé USB, puis sélectionnez Ajouter depuis un répertoire.</string>
+    <string name="settings_pictures_no_space">Espace de stockage insuffisant sur cette TV. Libérez de l’espace, puis réessayez.</string>
+    <string name="settings_pictures_name_taken">Une autre image nommée <xliff:g id="name" example="holiday.jpg">%1$s</xliff:g> existe déjà dans Luncher. Renommez-la ou supprimez-la dans Luncher, ou renommez le fichier, puis réessayez.</string>
+    <string name="settings_pictures_folder_where">Images sur cette TV ou sur une clé USB, dans le dossier <xliff:g id="folder" example="Android/media/com.luncher.launcher">%1$s</xliff:g></string>
+    <string name="settings_pictures_folder_local">Local</string>
+    <string name="settings_pictures_folder_usb">Clé USB</string>
+    <string name="settings_pictures_folder_row"><xliff:g id="where" example="USB drive">%1$s</xliff:g> · <xliff:g id="details" example="4000 × 3000 · 2.4 MB">%2$s</xliff:g></string>
+    <string name="settings_pictures_folder_unsupported">Le format <xliff:g id="format" example="HEIF (HEIC)">%1$s</xliff:g> n’est pas pris en charge sur cette TV</string>
+    <string name="settings_pictures_folder_too_large_bytes">Trop volumineuse (plus de <xliff:g id="size" example="50 MB">%1$s</xliff:g>)</string>
+    <plurals name="settings_pictures_folder_too_large_pixels">
+        <item quantity="one">Trop volumineuse (plus de <xliff:g id="megapixels" example="1">%d</xliff:g> mégapixel)</item>
+        <item quantity="other">Trop volumineuse (plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels)</item>
+        <item quantity="many">Trop volumineuse (plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels)</item>
+    </plurals>
+    <string name="settings_pictures_folder_damaged">Endommagé</string>
+    <string name="settings_pictures_folder_name_taken">Nom déjà utilisé dans Luncher</string>
+    <string name="settings_pictures_folder_add_all">Tout ajouter</string>
+    <string name="settings_pictures_folder_note">Appuyez sur OK pour copier l’image dans la bibliothèque d’images de Luncher. Une fois l’image ajoutée, le fichier et la clé USB ne sont plus nécessaires.</string>
+    <string name="settings_pictures_folder_looking">Recherche d’images…</string>
+    <string name="settings_pictures_folder_empty">Pas encore d’image</string>
+    <string name="settings_hide_apps_hint">Appuyez sur OK pour masquer une application ou pour l’afficher à nouveau</string>
+    <string name="settings_appearance_theme">Thème</string>
+    <string name="settings_appearance_accent">Couleur d’accentuation</string>
+    <string name="settings_appearance_mode">Mode</string>
+    <string name="settings_appearance_orange">Orange</string>
+    <string name="settings_appearance_pink">Rose</string>
+    <string name="settings_appearance_purple">Violet</string>
+    <string name="settings_appearance_blue">Bleu</string>
+    <string name="settings_appearance_teal">Turquoise</string>
+    <string name="settings_appearance_green">Vert</string>
+    <string name="settings_appearance_amber">Ambre</string>
+    <string name="settings_appearance_gray">Gris</string>
+    <string name="settings_appearance_dark">Sombre</string>
+    <string name="settings_appearance_light_mode">Clair</string>
+    <string name="settings_pictures_label">Images</string>
+    <string name="settings_pictures_folder_label">Dans le dossier</string>
+    <plurals name="settings_pictures_folder_count">
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image</item>
+        <item quantity="other"><xliff:g id="count" example="5">%d</xliff:g> images</item>
+        <item quantity="many"><xliff:g id="count" example="5">%d</xliff:g> images</item>
+    </plurals>
+    <string name="settings_pictures_folder_preview_label">Prévisualisation</string>
+</resources>

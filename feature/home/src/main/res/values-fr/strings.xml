@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- French. What each string is for: values/strings.xml. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="home_no_apps">Aucune application TV installée</string>
+    <string name="home_all_hidden">Toutes les applications sont masquées. Ouvrez <xliff:g id="settings" example="Paramètres">%1$s</xliff:g> → <xliff:g id="hide_apps" example="Applications masquées">%2$s</xliff:g> pour les afficher à nouveau.</string>
+    <string name="home_settings">Paramètres</string>
+    <string name="home_menu_move">Déplacer</string>
+    <string name="home_menu_hide">Masquer</string>
+    <string name="home_menu_rename">Renommer</string>
+    <string name="home_menu_tile_banner">Bannière de la tuile</string>
+    <string name="home_menu_info">Informations sur l’application</string>
+    <string name="home_menu_info_unavailable">Les informations sur l’application ne sont pas disponibles sur cet appareil</string>
+    <string name="home_rename_title">Renommer</string>
+    <string name="home_rename_original">Nom initial : \u2068<xliff:g id="name" example="YouTube">%1$s</xliff:g>\u2069</string>
+    <string name="home_rename_cancel">Annuler</string>
+    <string name="home_rename_reset">Rétablir</string>
+    <string name="home_rename_confirm">Confirmer</string>
+    <string name="home_move_title">Déplacer l’application</string>
+    <string name="home_move_hint"><xliff:g id="arrows" example="↑↓←→">↑↓←→</xliff:g> Déplacer · OK Terminé</string>
+    <string name="home_wallpaper_screen_changed">Adaptation de l’arrière-plan à cet écran…</string>
+    <string name="home_wallpaper_outdated">Mise à jour de l’arrière-plan…</string>
+    <string name="home_wallpaper_saving">Traitement de l’arrière-plan…</string>
+    <string name="home_tile_images_screen_changed">Adaptation des bannières des tuiles à cet écran…</string>
+    <string name="home_tile_images_outdated">Mise à jour des bannières des tuiles…</string>
+    <string name="home_tile_images_saving">Traitement de la bannière de la tuile…</string>
+</resources>
