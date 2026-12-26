@@ -51,7 +51,7 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_appearance_reset">Rétablir</string>
     <string name="settings_appearance_reset_question">Rétablir les paramètres d’apparence d’origine ?</string>
     <string name="settings_appearance_reset_text">Chaque paramètre est rétabli à sa valeur d’origine.</string>
-    <string name="settings_appearance_reset_text_background">Chaque paramètre est rétabli à sa valeur d’origine : l’accueil n’aura plus d’arrière-plan. L’arrière-plan reste dans la bibliothèque d’images de Luncher.</string>
+    <string name="settings_appearance_reset_text_background">Chaque paramètre est rétabli à sa valeur d’origine : l’accueil n’aura plus d’arrière-plan. L’image reste dans les images de Luncher.</string>
     <string name="settings_appearance_reset_confirm">Rétablir</string>
     <string name="settings_system">Paramètres système</string>
     <string name="settings_system_unavailable">Paramètres système indisponibles sur cet appareil</string>
@@ -63,19 +63,19 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_pictures_delete_all_question">Supprimer toutes les images ?</string>
     <plurals name="settings_pictures_delete_all_used_background"
         tools:ignore="ImpliedQuantity">
-        <item quantity="one">Utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
-        <item quantity="other">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
-        <item quantity="many">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan</item>
+        <item quantity="one">Utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan.</item>
+        <item quantity="other">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan.</item>
+        <item quantity="many">Une image est utilisée comme arrière-plan : l’accueil n’aura plus d’arrière-plan.</item>
     </plurals>
     <plurals name="settings_pictures_delete_all_text"
         tools:ignore="ImpliedQuantity">
-        <item quantity="one">L’image est supprimée uniquement de la bibliothèque d’images de Luncher.</item>
-        <item quantity="other">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement de la bibliothèque d’images de Luncher.</item>
-        <item quantity="many">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement de la bibliothèque d’images de Luncher.</item>
+        <item quantity="one">L’image est supprimée uniquement des images de Luncher.</item>
+        <item quantity="other">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement des images de Luncher.</item>
+        <item quantity="many">Les <xliff:g id="count" example="9">%d</xliff:g> images sont supprimées uniquement des images de Luncher.</item>
     </plurals>
     <string name="settings_picture_editor_discard_question">Abandonner les modifications ?</string>
     <string name="settings_background_discard_text">Les modifications apportées à l’arrière-plan ne sont pas enregistrées.</string>
-    <string name="settings_tile_banner_discard_text">Les modifications apportées à la bannière de tuile ne sont pas enregistrées.</string>
+    <string name="settings_tile_banner_discard_text">Les modifications apportées à la bannière de la tuile ne sont pas enregistrées.</string>
     <string name="settings_picture_editor_discard">Abandonner</string>
     <string name="settings_background_applying">Traitement de l’arrière-plan…</string>
     <string name="settings_tile_banner_saving">Traitement de la bannière de la tuile…</string>
@@ -93,9 +93,9 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_received_nothing">Rien à ajouter</string>
     <string name="settings_received_nothing_text">L’application n’a partagé aucune image.</string>
     <plurals name="settings_received_already_count">
-        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image est déjà présente dans Luncher</item>
-        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà présentes dans Luncher</item>
-        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà présentes dans Luncher</item>
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image est déjà dans les images de Luncher</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà dans les images de Luncher</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images sont déjà dans les images de Luncher</item>
     </plurals>
     <plurals name="settings_received_not_a_picture_count">
         <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> fichier n’est pas une image ou est endommagé</item>
@@ -118,9 +118,9 @@ xmlns:tools="http://schemas.android.com/tools">
         <item quantity="many"><xliff:g id="count" example="2">%1$d</xliff:g> images dépassent la limite de <xliff:g id="megapixels" example="64">%2$d</xliff:g> mégapixels</item>
     </plurals>
     <plurals name="settings_received_name_taken_count">
-        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image porte un nom déjà utilisé dans Luncher</item>
-        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans Luncher</item>
-        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans Luncher</item>
+        <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image porte un nom déjà utilisé dans les images de Luncher</item>
+        <item quantity="other"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans les images de Luncher</item>
+        <item quantity="many"><xliff:g id="count" example="2">%d</xliff:g> images portent un nom déjà utilisé dans les images de Luncher</item>
     </plurals>
     <plurals name="settings_received_unreadable_count">
         <item quantity="one"><xliff:g id="count" example="1">%d</xliff:g> image n’a pas pu être lue</item>
@@ -145,8 +145,8 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_pictures_adding">Ajout de l’image…</string>
     <string name="settings_pictures_how">Pour ajouter une image :</string>
     <string name="settings_pictures_how_share">Dans un gestionnaire de fichiers ou une galerie, sélectionnez Partager, puis Luncher.</string>
-    <string name="settings_pictures_how_folder">Ou copiez les images dans le répertoire suivant, sur la TV ou sur une clé USB, puis sélectionnez Ajouter depuis un répertoire :</string>
-    <string name="settings_pictures_add_from_folder">Ajouter depuis un répertoire</string>
+    <string name="settings_pictures_how_folder">Ou copiez les images dans le dossier suivant, sur la TV ou sur une clé USB, puis sélectionnez Ajouter depuis un dossier :</string>
+    <string name="settings_pictures_add_from_folder">Ajouter depuis un dossier</string>
     <string name="settings_pictures_details"><xliff:g id="width" example="1920">%1$d</xliff:g> × <xliff:g id="height" example="1080">%2$d</xliff:g> · <xliff:g id="size" example="3.1 MB">%3$s</xliff:g></string>
     <string name="settings_pictures_no_picture">Pas d’image</string>
     <string name="settings_tile_banner_original">Bannière d’origine</string>
@@ -161,14 +161,14 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_pictures_unnamed">Image</string>
     <string name="settings_pictures_delete">Supprimer</string>
     <string name="settings_pictures_delete_question">Supprimer <xliff:g id="name" example="beach.png">%1$s</xliff:g> ?</string>
-    <string name="settings_pictures_delete_used_background">Utilisée comme arrière-plan : l’accueil n’en aura plus</string>
+    <string name="settings_pictures_delete_used_background">Utilisée comme arrière-plan : l’accueil n’en aura plus.</string>
     <plurals name="settings_pictures_delete_used_tiles"
         tools:ignore="ImpliedQuantity">
         <item quantity="one">Utilisée sur une tuile : celle-ci retrouvera son image d’origine.</item>
         <item quantity="other">Utilisée sur <xliff:g id="count" example="3">%d</xliff:g> tuiles : celles-ci retrouveront leur image d’origine.</item>
         <item quantity="many">Utilisée sur <xliff:g id="count" example="3">%d</xliff:g> tuiles : celles-ci retrouveront leur image d’origine.</item>
     </plurals>
-    <string name="settings_pictures_delete_text">L’image est supprimée uniquement de la bibliothèque d’images de Luncher.</string>
+    <string name="settings_pictures_delete_text">L’image est supprimée uniquement des images de Luncher.</string>
     <string name="settings_pictures_sentences"><xliff:g id="first" example="Used on a tile.">%1$s</xliff:g> <xliff:g id="next" example="The picture is deleted.">%2$s</xliff:g></string>
     <string name="settings_pictures_rename">Renommer</string>
     <string name="settings_pictures_rename_title">Renommer l’image</string>
@@ -176,7 +176,7 @@ xmlns:tools="http://schemas.android.com/tools">
     <string name="settings_pictures_cancel">Annuler</string>
     <string name="settings_pictures_ok">OK</string>
     <string name="settings_pictures_not_added">Image non ajoutée</string>
-    <string name="settings_pictures_already">Déjà présente dans Luncher</string>
+    <string name="settings_pictures_already">Déjà dans les images de Luncher</string>
     <string name="settings_pictures_not_a_picture">Le fichier n’est pas une image ou est endommagé.</string>
     <string name="settings_pictures_unsupported">Cette TV ne prend pas en charge le format <xliff:g id="format" example="HEIF (HEIC)">%1$s</xliff:g>. Convertissez l’image en JPEG ou en PNG, puis réessayez.</string>
     <string name="settings_pictures_too_large_bytes">Image trop volumineuse : plus de <xliff:g id="size" example="50 MB">%1$s</xliff:g>.</string>
@@ -185,9 +185,9 @@ xmlns:tools="http://schemas.android.com/tools">
         <item quantity="other">Image trop volumineuse : plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels.</item>
         <item quantity="many">Image trop volumineuse : plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels.</item>
     </plurals>
-    <string name="settings_pictures_unreadable">Le fichier ne peut pas être lu. Copiez-le dans le répertoire <xliff:g id="folder" example="Android/media/com.luncher.launcher">%1$s</xliff:g> sur cette TV ou sur une clé USB, puis sélectionnez Ajouter depuis un répertoire.</string>
+    <string name="settings_pictures_unreadable">Le fichier ne peut pas être lu. Copiez-le dans le dossier <xliff:g id="folder" example="Android/media/com.luncher.launcher">%1$s</xliff:g> sur cette TV ou sur une clé USB, puis sélectionnez Ajouter depuis un dossier.</string>
     <string name="settings_pictures_no_space">Espace de stockage insuffisant sur cette TV. Libérez de l’espace, puis réessayez.</string>
-    <string name="settings_pictures_name_taken">Une autre image nommée <xliff:g id="name" example="holiday.jpg">%1$s</xliff:g> existe déjà dans Luncher. Renommez-la ou supprimez-la dans Luncher, ou renommez le fichier, puis réessayez.</string>
+    <string name="settings_pictures_name_taken">Une autre image nommée <xliff:g id="name" example="holiday.jpg">%1$s</xliff:g> existe déjà dans les images de Luncher. Renommez-la ou supprimez-la dans Luncher, ou renommez le fichier, puis réessayez.</string>
     <string name="settings_pictures_folder_where">Images sur cette TV ou sur une clé USB, dans le dossier <xliff:g id="folder" example="Android/media/com.luncher.launcher">%1$s</xliff:g></string>
     <string name="settings_pictures_folder_local">Local</string>
     <string name="settings_pictures_folder_usb">Clé USB</string>
@@ -199,10 +199,10 @@ xmlns:tools="http://schemas.android.com/tools">
         <item quantity="other">Trop volumineuse (plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels)</item>
         <item quantity="many">Trop volumineuse (plus de <xliff:g id="megapixels" example="64">%d</xliff:g> mégapixels)</item>
     </plurals>
-    <string name="settings_pictures_folder_damaged">Endommagé</string>
-    <string name="settings_pictures_folder_name_taken">Nom déjà utilisé dans Luncher</string>
+    <string name="settings_pictures_folder_damaged">Endommagée</string>
+    <string name="settings_pictures_folder_name_taken">Nom déjà utilisé dans les images de Luncher</string>
     <string name="settings_pictures_folder_add_all">Tout ajouter</string>
-    <string name="settings_pictures_folder_note">Appuyez sur OK pour copier l’image dans la bibliothèque d’images de Luncher. Une fois l’image ajoutée, le fichier et la clé USB ne sont plus nécessaires.</string>
+    <string name="settings_pictures_folder_note">Appuyez sur OK pour ajouter une copie aux images de Luncher. Une fois l’image ajoutée, le fichier et la clé USB ne sont plus nécessaires.</string>
     <string name="settings_pictures_folder_looking">Recherche d’images…</string>
     <string name="settings_pictures_folder_empty">Pas encore d’image</string>
     <string name="settings_hide_apps_hint">Appuyez sur OK pour masquer une application ou pour l’afficher à nouveau</string>
